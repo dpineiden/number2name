@@ -25,7 +25,7 @@ setup(
             'License :: OSI Approved :: MIT License',],
         keywords='numbers words',
         packages=find_packages(),
-        install_requires=['markdown==2.6.5'],
+        install_requires=['markdown==3.8.1'],
         package_data={
             #'sample': ['package_data.dat'],
         },
